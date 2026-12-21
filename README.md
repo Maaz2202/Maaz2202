@@ -6,7 +6,7 @@ I'm a Natural Sciences student at the University of Calgary, combining **Compute
 - Studying for CompTIA A+ and building SQL and Python (pandas) skills
 - Working toward a 2027 co-op placement
 
-**Tools I use:** Python · Java · JavaScript · HTML/CSS · Git · Linux command line
+**Tools I use:** Python · Java · JavaScript · HTML/CSS · Git · Linux command line<br>
 **Learning:** SQL · ArcGIS Pro / QGIS · networking
 
 **Projects**
